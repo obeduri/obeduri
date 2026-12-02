@@ -1,17 +1,17 @@
 {
   "username": "obeduri",
-  "generated_at": "2026-11-30T19:25:39Z",
+  "generated_at": "2026-12-02T02:52:45Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 2358,
+  "total_contributions": 2370,
   "active_days": 249,
   "avg_per_active_day": 9.5,
   "current_streak": {
-    "length": 51,
-    "start": "2026-10-11",
-    "end": "2026-11-30"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 51,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 103
+      "total": 115
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1904,8 +1908,18 @@
     },
     {
       "date": "2026-11-30",
-      "count": 13,
-      "level": 2
+      "count": 25,
+      "level": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "level": 0
     }
   ]
 }
